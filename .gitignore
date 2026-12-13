@@ -1,0 +1,39 @@
+# Package managers, Python environments and workstation state
+node_modules/
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.log
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# Rebuilt by npm run build
+/index.html
+/dist/
+
+# Local authoring files. The game builds from media/ and the three tracks.
+/*.glb
+/*.blend
+/*.blend[0-9]*
+/*.blend@
+/*.hdr
+/assets/*
+!/assets/bgm_menu.mp3
+!/assets/bgm_race.mp3
+!/assets/bgm_finish.mp3
+
+# Historical exports, video and comparison captures (root only)
+/*.zip
+/*.mp4
+/*.png
+/*.jpg
+/tail-compare.html

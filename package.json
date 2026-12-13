@@ -1,0 +1,20 @@
+{
+  "name": "grid-rush",
+  "version": "1.0.0",
+  "description": "3D WebGL open-wheel circuit racing game built with Three.js",
+  "license": "Apache-2.0",
+  "private": true,
+  "scripts": {
+    "build": "python3 build.py",
+    "build:web": "python3 build.py web",
+    "build:offline": "python3 build.py offline",
+    "preview": "python3 -m http.server --bind 127.0.0.1 --directory dist 8080",
+    "test": "node opponents_test.mjs"
+  },
+  "dependencies": {
+    "three": "0.170.0"
+  },
+  "devDependencies": {
+    "esbuild": "0.25.0"
+  }
+}
